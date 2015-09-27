@@ -7,7 +7,6 @@ Please follow this simple rules if you want to contribute to `APAddressBook`:
 5. Don't change Example applications, except of bugs and major issues.
 6. Don't forget to import new classes in Swift-bridging file.
 7. Check both Example applications build state before submit pull request.
+8. If you want to represent new feature in `Example` app, please, create you own repo with example and let us now. We'll put a link on it in README.
 
 Thank you!
-
- 
